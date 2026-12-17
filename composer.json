@@ -1,0 +1,13 @@
+{
+  "name": "z2ip/z2ip-php-sdk",
+  "version": "1.0.0",
+  "require": {
+    "php": ">=8.1",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "classmap": [
+      "src/"
+    ]
+  }
+}
